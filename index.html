@@ -1,0 +1,466 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="obsidian">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Devraj Roy — Senior Software Engineer | Java, Microservices, React &amp; Salesforce</title>
+  <meta name="description"
+    content="Portfolio of Devraj Roy — Senior Software Engineer specializing in Java, Spring Boot Microservices, React JS, AWS, Salesforce, and Gen-AI integration." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;500;600&family=Space+Grotesk:wght@500;600;700&display=swap"
+    rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+
+<body>
+  <!-- Subtle ambient noise & spotlight -->
+  <div class="cursor-glow" id="cursorGlow" aria-hidden="true"></div>
+
+  <!-- Navigation -->
+  <header class="site-header" id="siteHeader">
+    <div class="container header-inner">
+      <a href="#top" class="brand" aria-label="Devraj Roy Home">
+        <span class="brand-mark"><img src="avatar.jpg" alt="Devraj Roy" /></span>
+        <span class="brand-text">Devraj Roy</span>
+      </a>
+
+      <nav class="nav-links" aria-label="Primary">
+        <a href="#experience">Experience</a>
+        <a href="#skills">Skills</a>
+        <a href="#arcade">Mini-Game</a>
+        <a href="#education">Education</a>
+        <a href="#contact">Contact</a>
+      </nav>
+
+      <div class="header-actions">
+        <div class="theme-switcher" role="group" aria-label="Theme Switcher">
+          <button type="button" class="theme-btn active" data-theme-value="obsidian" title="Obsidian Dark Mode">
+            <span class="theme-dot obsidian-dot"></span>
+            <span class="theme-label">Obsidian</span>
+          </button>
+          <button type="button" class="theme-btn" data-theme-value="midnight" title="Midnight Neon Dark Mode">
+            <span class="theme-dot midnight-dot"></span>
+            <span class="theme-label">Midnight</span>
+          </button>
+        </div>
+        <button type="button" class="mobile-menu-btn" id="mobileMenuBtn" aria-label="Toggle Menu" aria-expanded="false">
+          <span></span><span></span>
+        </button>
+      </div>
+    </div>
+    <div class="mobile-nav" id="mobileNav">
+      <a href="#experience">Experience</a>
+      <a href="#skills">Skills</a>
+      <a href="#arcade">Mini-Game</a>
+      <a href="#education">Education</a>
+      <a href="#contact">Contact</a>
+    </div>
+  </header>
+
+  <main id="top">
+    <!-- Hero Section -->
+    <section class="hero">
+      <canvas id="heroCanvas" class="hero-canvas" aria-hidden="true"></canvas>
+      <div class="container hero-grid">
+        <div class="hero-content reveal">
+          <div class="status-pill">
+            <span class="pulse-dot"></span>
+            <span>Senior Java Developer @ Rapid Care Transcription</span>
+          </div>
+          <h1 class="hero-title">
+            Engineering resilient <span class="accent-text">microservices</span> &amp; intelligent full-stack systems.
+          </h1>
+          <p class="hero-subtitle">
+            I'm <strong>Devraj Roy</strong> — a Senior Software Engineer with <strong>4.5+ years</strong> of experience
+            building enterprise Java/Spring Boot architectures, React interfaces, AWS cloud deployments, and Gen-AI
+            healthcare platforms.
+          </p>
+          <div class="hero-cta">
+            <a href="#experience" class="btn btn-primary">Explore Work</a>
+            <a href="Devraj_Roy_Resume_JAVA_REACT_SALESFORCE (1).pdf" download="Devraj_Roy_Resume.pdf"
+              class="btn btn-secondary">
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+                aria-hidden="true">
+                <path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"></path>
+                <polyline points="7 10 12 15 17 10"></polyline>
+                <line x1="12" y1="15" x2="12" y2="3"></line>
+              </svg>
+              <span>Download Resume</span>
+            </a>
+            <a href="#arcade" class="btn btn-ghost">Play API Defender</a>
+            <button type="button" class="btn btn-ghost" id="copyEmailHero">
+              <span id="copyEmailText">dvrj2580@gmail.com</span>
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+                aria-hidden="true">
+                <rect x="9" y="9" width="13" height="13" rx="2" ry="2"></rect>
+                <path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1"></path>
+              </svg>
+            </button>
+          </div>
+        </div>
+
+        <div class="hero-card reveal">
+          <div class="terminal-window">
+            <div class="terminal-bar">
+              <div class="terminal-dots">
+                <span></span><span></span><span></span>
+              </div>
+              <span class="terminal-title">devraj.profile.json</span>
+              <span class="terminal-badge">PROD</span>
+            </div>
+            <div class="terminal-profile">
+              <img src="avatar.jpg" alt="Devraj Roy" class="terminal-avatar" />
+              <div class="terminal-profile-meta">
+                <strong>Devraj Roy</strong>
+                <span>Senior Java &amp; Full-Stack Engineer</span>
+              </div>
+            </div>
+            <div class="terminal-body">
+              <div class="code-line"><span class="k">"name"</span>: <span class="s">"Devraj Roy"</span>,</div>
+              <div class="code-line"><span class="k">"location"</span>: <span class="s">"Kolkata, West Bengal,
+                  India"</span>,</div>
+              <div class="code-line"><span class="k">"role"</span>: <span class="s">"Senior Software Engineer"</span>,
+              </div>
+              <div class="code-line"><span class="k">"core_stack"</span>: [<span class="s">"Java 11+"</span>, <span
+                  class="s">"Spring Boot"</span>, <span class="s">"React JS"</span>, <span class="s">"AWS"</span>],
+              </div>
+              <div class="code-line"><span class="k">"crm_ai"</span>: [<span class="s">"Salesforce PD1"</span>, <span
+                  class="s">"Gen-AI"</span>, <span class="s">"Google STT"</span>],</div>
+              <div class="code-line"><span class="k">"education"</span>: [<span class="s">"MBA (IT) '26"</span>, <span
+                  class="s">"B.Tech (CSE) '21"</span>],</div>
+              <div class="code-line"><span class="k">"compliance"</span>: <span class="s">"HIPAA · RBAC ·
+                  SonarQube"</span></div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Metrics Strip -->
+      <div class="container metrics-strip reveal">
+        <div class="metric-item">
+          <span class="metric-value">4.5+</span>
+          <span class="metric-label">Years Experience</span>
+        </div>
+        <div class="metric-item">
+          <span class="metric-value">80%</span>
+          <span class="metric-label">Test Coverage Uplift</span>
+        </div>
+        <div class="metric-item">
+          <span class="metric-value">3</span>
+          <span class="metric-label">AI Healthcare Platforms</span>
+        </div>
+        <div class="metric-item">
+          <span class="metric-value">5</span>
+          <span class="metric-label">Industry Certifications</span>
+        </div>
+      </div>
+    </section>
+
+    <!-- Experience & Projects Section -->
+    <section id="experience" class="section">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-eyebrow">01 / Experience &amp; Systems</span>
+          <h2 class="section-title">Production impact across healthcare, consulting &amp; cloud.</h2>
+        </div>
+
+        <div class="timeline">
+          <!-- Rapid Care Transcription -->
+          <article class="exp-card reveal">
+            <div class="exp-meta">
+              <div>
+                <h3 class="exp-role">Senior Java Developer</h3>
+                <p class="exp-company">Rapid Care Transcription Pvt. Ltd. · Kolkata, India</p>
+              </div>
+              <span class="exp-date">Apr 2025 – Present</span>
+            </div>
+
+            <div class="project-grid">
+              <div class="project-box">
+                <div class="project-tag">AI Medical Coding</div>
+                <h4>ExpressCode</h4>
+                <p>Backend microservices automating ICD/CPT code assignment from clinical documentation. Built RESTful
+                  APIs for suggestion, validation, and submission with HIPAA-compliant data handling, RBAC, and audit
+                  trails.</p>
+              </div>
+              <div class="project-box">
+                <div class="project-tag">AI Document Review</div>
+                <h4>DOVE</h4>
+                <p>Spring Boot services orchestrating AI model inference calls for clinical review workflows, quality
+                  checks, and PDC (Potentially Disruptive Condition) identification with structured audit-ready
+                  resolution.</p>
+              </div>
+              <div class="project-box">
+                <div class="project-tag">Desktop &amp; Speech AI</div>
+                <h4>ExpressEditor</h4>
+                <p>Backend REST APIs for a Windows transcription editor integrating Google STT and IBM Watson speech
+                  engines, AWS S3/FTP audio pipelines, and JUnit/Mockito test suites.</p>
+              </div>
+            </div>
+
+            <div class="tech-pills">
+              <span>Java 11+</span><span>Spring Boot</span><span>Microservices</span><span>MySQL</span>
+              <span>AWS S3</span><span>IBM Watson</span><span>Google STT</span><span>React</span><span>Vaadin</span>
+            </div>
+          </article>
+
+          <!-- Cognizant -->
+          <article class="exp-card reveal">
+            <div class="exp-meta">
+              <div>
+                <h3 class="exp-role">Software Engineer</h3>
+                <p class="exp-company">Cognizant Technology Solutions · Bangalore, India</p>
+              </div>
+              <span class="exp-date">Dec 2021 – Apr 2024</span>
+            </div>
+            <ul class="exp-list">
+              <li>Drove an <strong>80% increase in unit-test code coverage</strong> for targeted microservices (measured
+                via SonarQube), significantly reducing production defect rates.</li>
+              <li>Engineered a <strong>Book-Store Distributed Application (BSA)</strong> with transactional ordering,
+                admin privilege management, and order history modules — delivered on schedule and under budget.</li>
+              <li>Designed RESTful Spring Boot microservices, optimised CPU-intensive algorithms and SQL queries, and
+                built responsive <strong>React JS</strong> front-end components.</li>
+              <li>Deployed applications on <strong>AWS</strong> and mentored junior developers on Spring Boot best
+                practices across Agile/Scrum teams of 8–12 engineers.</li>
+            </ul>
+            <div class="tech-pills">
+              <span>Java</span><span>Spring Boot</span><span>React JS</span><span>H2 / MySQL</span>
+              <span>AWS</span><span>SonarQube</span><span>Git</span><span>Agile/Scrum</span>
+            </div>
+          </article>
+
+          <!-- Poornam Info Vision -->
+          <article class="exp-card reveal">
+            <div class="exp-meta">
+              <div>
+                <h3 class="exp-role">Linux Server Administrator</h3>
+                <p class="exp-company">Poornam Info Vision Pvt. Ltd. · Kerala, India</p>
+              </div>
+              <span class="exp-date">May 2021 – Aug 2021</span>
+            </div>
+            <ul class="exp-list">
+              <li>Managed Linux server configuration, patch management, and maintenance tasks, improving system uptime
+                and stability.</li>
+              <li>Automated software deployment pipelines using shell scripting and conducted security log audits to
+                maintain near-zero unplanned downtime.</li>
+            </ul>
+            <div class="tech-pills">
+              <span>Linux</span><span>Shell Scripting</span><span>Security Audits</span><span>CI/CD</span>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Skills Section -->
+    <section id="skills" class="section section-alt">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-eyebrow">02 / Technical Arsenal</span>
+          <h2 class="section-title">Full-stack depth from JVM internals to cloud &amp; CRM.</h2>
+        </div>
+
+        <div class="skills-grid">
+          <div class="skill-card reveal">
+            <h3>Languages</h3>
+            <p>Java (Expert), JavaScript ES6+ (Intermediate), Python (Intermediate), Apex (Salesforce), SQL</p>
+          </div>
+          <div class="skill-card reveal">
+            <h3>Backend &amp; Microservices</h3>
+            <p>Spring Boot, Spring MVC, Spring Security, Spring Data JPA, RESTful APIs, Microservices</p>
+          </div>
+          <div class="skill-card reveal">
+            <h3>Frontend</h3>
+            <p>React JS, HTML5, CSS3, Responsive UI Architecture, Vaadin</p>
+          </div>
+          <div class="skill-card reveal">
+            <h3>Cloud &amp; DevOps</h3>
+            <p>AWS (EC2, S3, Lambda), Docker (basic), Git, GitHub, CI/CD Pipelines</p>
+          </div>
+          <div class="skill-card reveal">
+            <h3>Databases &amp; Quality</h3>
+            <p>MySQL, H2, RDBMS Design, Query Optimisation, JUnit, Mockito, SonarQube</p>
+          </div>
+          <div class="skill-card reveal">
+            <h3>Salesforce, AI &amp; Security</h3>
+            <p>Apex, Visualforce, SOQL, Triggers, LWC, Gen-AI &amp; Speech-to-Text APIs, HIPAA, RBAC</p>
+          </div>
+        </div>
+
+        <!-- LeetCode Live Metrics Card -->
+        <div class="leetcode-card reveal" id="leetcodeCard">
+          <div class="leetcode-header">
+            <div>
+              <span class="section-eyebrow">DSA &amp; Problem Solving</span>
+              <h3>LeetCode Live Telemetry</h3>
+              <p class="leetcode-handle">Profile: <a href="https://leetcode.com/u/1VQYUCEvKR/" target="_blank" rel="noopener noreferrer">@1VQYUCEvKR</a></p>
+            </div>
+            <a href="https://leetcode.com/u/1VQYUCEvKR/" target="_blank" rel="noopener noreferrer" class="btn btn-secondary btn-sm">View Profile</a>
+          </div>
+          <div class="leetcode-stats" id="leetcodeStats">
+            <div class="lc-stat"><span>TOTAL SOLVED</span><strong id="lcTotal">—</strong></div>
+            <div class="lc-stat lc-easy"><span>EASY</span><strong id="lcEasy">—</strong></div>
+            <div class="lc-stat lc-medium"><span>MEDIUM</span><strong id="lcMedium">—</strong></div>
+            <div class="lc-stat lc-hard"><span>HARD</span><strong id="lcHard">—</strong></div>
+            <div class="lc-stat"><span>ACCEPTANCE</span><strong id="lcAcceptance">—</strong></div>
+            <div class="lc-stat"><span>RANKING</span><strong id="lcRank">—</strong></div>
+          </div>
+          <p class="leetcode-status" id="leetcodeStatus">Fetching live stats from LeetCode...</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- Interactive Mini-Game Section -->
+    <section id="arcade" class="section">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-eyebrow">03 / Interactive Mini-Game</span>
+          <h2 class="section-title">API Gateway Defender</h2>
+          <p class="section-desc">Catch valid <code>200 OK</code> packets &amp; <code>JWT</code> tokens. Dodge
+            <code>500 ERR</code> bugs. Use <strong>Arrow Keys</strong>, <strong>A / D</strong>, or <strong>Mouse /
+              Touch</strong>.</p>
+        </div>
+
+        <div class="game-wrapper reveal">
+          <div class="game-hud">
+            <div class="hud-stat"><span>SCORE</span><strong id="gameScore">0</strong></div>
+            <div class="hud-stat"><span>COMBO</span><strong id="gameCombo">x1</strong></div>
+            <div class="hud-stat"><span>LIVES</span><strong id="gameLives">3</strong></div>
+            <div class="hud-stat"><span>BEST</span><strong id="gameBest">0</strong></div>
+            <button type="button" class="btn btn-primary btn-sm" id="gameStartBtn">Start Game</button>
+          </div>
+          <div class="canvas-stage">
+            <canvas id="gameCanvas" width="840" height="400"></canvas>
+            <div class="game-overlay" id="gameOverlay">
+              <div class="overlay-card">
+                <h3 id="overlayTitle">Ready to Defend the Gateway?</h3>
+                <p id="overlayDesc">Catch green <strong>200 OK</strong> &amp; gold <strong>JWT</strong> packets. Avoid
+                  red <strong>500 ERR</strong> bugs.</p>
+                <button type="button" class="btn btn-primary" id="overlayStartBtn">Launch Node</button>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Education & Certifications -->
+    <section id="education" class="section section-alt">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-eyebrow">04 / Education &amp; Credentials</span>
+          <h2 class="section-title">Bridging engineering depth with IT strategy.</h2>
+        </div>
+
+        <div class="edu-grid">
+          <div class="edu-card reveal">
+            <span class="edu-date">Jan 2024 – Feb 2026</span>
+            <h3>MBA — Information Technology</h3>
+            <p class="edu-school">Amity University · Noida, India</p>
+            <p class="edu-detail">Coursework: IT Governance, Enterprise Architecture, Agile/Scrum/Waterfall PM, ERP
+              Systems, Data Analytics, ITIL Service Management, Digital Transformation Strategy.</p>
+          </div>
+          <div class="edu-card reveal">
+            <span class="edu-date">Aug 2017 – Aug 2021</span>
+            <h3>B.Tech. — Computer Engineering</h3>
+            <p class="edu-school">Hooghly Engineering and Technology College · Kolkata, India</p>
+            <p class="edu-detail">Final-year project: Emotion Detection System using CNN (Python, OpenCV,
+              TensorFlow/Keras, Scikit-learn) classifying emotions from facial, audio, and text data.</p>
+          </div>
+        </div>
+
+        <div class="cert-grid reveal">
+          <div class="cert-badge">
+            <span class="cert-year">AWS</span>
+            <strong>AWS Certified Cloud Practitioner</strong>
+            <span>Amazon Web Services</span>
+          </div>
+          <div class="cert-badge">
+            <span class="cert-year">2023</span>
+            <strong>Salesforce Certified Platform Developer I</strong>
+            <span>Salesforce</span>
+          </div>
+          <div class="cert-badge">
+            <span class="cert-year">2023</span>
+            <strong>Generative AI Intermediate — Voyager</strong>
+            <span>Cognizant / Industry</span>
+          </div>
+          <div class="cert-badge">
+            <span class="cert-year">2024</span>
+            <strong>Project Management Foundation</strong>
+            <span>PMI / Industry</span>
+          </div>
+          <div class="cert-badge">
+            <span class="cert-year">2021</span>
+            <strong>ADM RBP Junior Software Engineer</strong>
+            <span>Industry</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="section">
+      <div class="container contact-box reveal">
+        <span class="section-eyebrow">05 / Get In Touch</span>
+        <h2 class="section-title">Let's build something reliable at scale.</h2>
+        <p class="section-desc">Open to Senior Java / Full-Stack / Microservices &amp; Salesforce engineering roles.</p>
+        <div class="contact-actions">
+          <a href="mailto:dvrj2580@gmail.com" class="btn btn-primary">dvrj2580@gmail.com</a>
+          <a href="https://linkedin.com/in/devraj-roy" target="_blank" rel="noopener noreferrer"
+            class="btn btn-secondary">LinkedIn Profile</a>
+          <a href="tel:+916295733175" class="btn btn-ghost">+91-6295733175</a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <span>© 2026 Devraj Roy · Kolkata, India</span>
+      <span>Built for GitHub Pages · Obsidian &amp; Midnight</span>
+    </div>
+  </footer>
+
+  <!-- Floating AI Resume Assistant -->
+  <div class="ai-widget" id="aiWidget">
+    <button type="button" class="ai-fab" id="aiToggleBtn" aria-label="Open AI Assistant" aria-expanded="false">
+      <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+        <path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"></path>
+      </svg>
+      <span>Ask AI</span>
+    </button>
+
+    <div class="ai-panel" id="aiPanel" hidden>
+      <div class="ai-header">
+        <div>
+          <strong>Devraj's AI Assistant</strong>
+          <span>Ask about experience, stack &amp; projects</span>
+        </div>
+        <button type="button" class="ai-close" id="aiCloseBtn" aria-label="Close AI Assistant">&times;</button>
+      </div>
+      <div class="ai-messages" id="aiMessages">
+        <div class="ai-msg ai-bot">
+          Hi! I'm Devraj's portfolio assistant. Ask me about his <strong>4.5+ years</strong> of Java/Spring Boot experience, <strong>AWS &amp; Salesforce</strong> certifications, or projects like <strong>ExpressCode</strong> &amp; <strong>DOVE</strong>.
+        </div>
+      </div>
+      <div class="ai-suggestions" id="aiSuggestions">
+        <button type="button" data-q="What is Devraj's experience?">Experience</button>
+        <button type="button" data-q="Tell me about his tech stack">Tech Stack</button>
+        <button type="button" data-q="What are his certifications?">Certifications</button>
+      </div>
+      <form class="ai-form" id="aiForm">
+        <input type="text" id="aiInput" placeholder="Ask something..." autocomplete="off" required />
+        <button type="submit" class="btn btn-primary btn-sm">Send</button>
+      </form>
+    </div>
+  </div>
+
+  <script src="app.js"></script>
+  <script src="game.js"></script>
+</body>
+
+</html>
