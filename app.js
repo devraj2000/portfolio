@@ -245,7 +245,7 @@
         return 'Education: MBA in Information Technology from Amity University (Jan 2024–Feb 2026) and B.Tech. in Computer Engineering from Hooghly Engineering & Technology College (2017–2021).';
       }
       if (s.includes('contact') || s.includes('email') || s.includes('phone') || s.includes('hire') || s.includes('linkedin')) {
-        return 'You can reach Devraj at dvrj2580@gmail.com, +91-6295733175, or on LinkedIn at linkedin.com/in/devraj-roy.';
+        return 'You can reach Devraj at dvrj2580@gmail.com, +91-6295733175, or on LinkedIn at linkedin.com/in/devraj-roy-13b360175/.';
       }
       if (s.includes('leetcode') || s.includes('dsa')) {
         return 'Check out Devraj\'s LeetCode profile at leetcode.com/u/1VQYUCEvKR/ — live stats are also displayed in the Skills section!';
